@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Campus Life | Sasha School of Life</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Quicksand:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4d5e6c",
+                    "inverse-surface": "#322f39",
+                    "inverse-on-surface": "#f5eefb",
+                    "on-primary-container": "#fffbff",
+                    "tertiary-fixed": "#d3e5f6",
+                    "secondary-fixed-dim": "#e5bad3",
+                    "on-primary-fixed-variant": "#5516be",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#d0bcff",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e7e0ed",
+                    "surface-container": "#f3ebf8",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#6d3bd7",
+                    "surface-container-high": "#ede5f3",
+                    "secondary-container": "#fdd0ea",
+                    "on-secondary-fixed-variant": "#5c3d51",
+                    "surface": "#fef7ff",
+                    "background": "#fef7ff",
+                    "secondary-fixed": "#ffd8ed",
+                    "primary-fixed": "#e9ddff",
+                    "on-primary-fixed": "#23005c",
+                    "on-surface-variant": "#494454",
+                    "on-tertiary-fixed": "#0c1d29",
+                    "surface-container-low": "#f8f1fe",
+                    "on-background": "#1d1a23",
+                    "primary-fixed-dim": "#d0bcff",
+                    "on-tertiary-fixed-variant": "#384956",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#b7c9d9",
+                    "surface-bright": "#fef7ff",
+                    "secondary": "#765469",
+                    "primary": "#6b38d4",
+                    "surface-container-highest": "#e7e0ed",
+                    "on-tertiary-container": "#fcfcff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1d1a23",
+                    "on-secondary-fixed": "#2c1325",
+                    "surface-dim": "#ded7e4",
+                    "outline": "#7b7486",
+                    "outline-variant": "#cbc3d7",
+                    "tertiary-container": "#657785",
+                    "on-error": "#ffffff",
+                    "primary-container": "#8455ef",
+                    "on-secondary-container": "#79576c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max": "1200px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "cloud-overlap": "-40px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Quicksand"],
+                    "headline-md": ["Quicksand"],
+                    "body-md": ["DM Sans"],
+                    "body-lg": ["DM Sans"],
+                    "label-sm": ["DM Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .floating-doodle {
+            position: absolute;
+            pointer-events: none;
+            z-index: 10;
+            filter: drop-shadow(0 2px 4px rgba(139, 92, 246, 0.1));
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(5deg); }
+        }
+        .delay-1 { animation-delay: 1s; }
+        .delay-2 { animation-delay: 2s; }
+        .delay-3 { animation-delay: 3s; }
+        
+        .watercolor-bg {
+            background: radial-gradient(circle at 10% 20%, rgba(233, 221, 255, 0.4) 0%, transparent 40%),
+                        radial-gradient(circle at 90% 80%, rgba(255, 216, 237, 0.3) 0%, transparent 40%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden watercolor-bg">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-8 py-3 w-[90%] mx-auto bg-surface/60 backdrop-blur-md rounded-full mt-6 border border-white/40 shadow-[0_10px_30px_rgba(139,92,246,0.1)]">
+<div class="font-display-lg text-headline-md text-primary">Sasha School of Life</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-body-lg text-body-lg text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="#">Home</a>
+<a class="font-body-lg text-body-lg text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="#">About</a>
+<a class="font-body-lg text-body-lg text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="#">Programs</a>
+<a class="font-body-lg text-body-lg text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary-container transition-all duration-300" href="#">Campus Life</a>
+<a class="font-body-lg text-body-lg text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="#">Admissions</a>
+</nav>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2 rounded-full font-body-md hover:shadow-lg scale-95 active:scale-90 transition-all duration-300">
+            Book a Campus Visit
+        </button>
+</header>
+<!-- Floating Decor Elements -->
+<div class="floating-doodle top-40 left-10 text-primary-fixed-dim delay-1">
+<span class="material-symbols-outlined text-[48px]">star</span>
+</div>
+<div class="floating-doodle top-80 right-20 text-secondary-fixed delay-2">
+<span class="material-symbols-outlined text-[64px]">sunny</span>
+</div>
+<div class="floating-doodle bottom-40 left-20 text-tertiary-fixed-dim delay-3">
+<span class="material-symbols-outlined text-[56px]">spa</span>
+</div>
+<!-- Hero Section -->
+<main class="pt-40 pb-20 px-gutter max-w-7xl mx-auto relative">
+<div class="text-center mb-20">
+<span class="bg-secondary-container text-on-secondary-container px-4 py-1 rounded-full font-label-sm uppercase tracking-widest">A Dreamscape for Discovery</span>
+<h1 class="font-display-lg text-display-lg text-primary mt-6 mb-4">Life at Sasha School</h1>
+<p class="font-body-lg text-body-lg text-tertiary max-w-2xl mx-auto italic">Nurturing every step of the journey through wonder, play, and organic exploration.</p>
+</div>
+<!-- Bento Gallery Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Outdoor Learning -->
+<div class="md:col-span-7 group relative overflow-hidden rounded-xl glass-card p-4 hover:translate-y-[-4px] transition-transform duration-500 shadow-[0_10px_30px_rgba(139,92,246,0.1)]">
+<div class="relative h-96 w-full rounded-lg overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A group of diverse, happy preschool children sitting in a circle on lush green grass under the soft morning sun. They are surrounded by wildflowers and butterflies in a peaceful, ethereal garden setting. The atmosphere is warm, natural, and filled with a sense of wonder, reflecting a Montessori outdoor learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsmOih3IpKQ7fKHKJdliDb-4Inr9ED0GqQg3Ug3Qn65vELw6Cb8O4BuLU1IWz_4csao-gBFHVkcYNwmuCzXCDkCQ_l_g-M6XJJEAIY2IcTjSfJC_Ra7-9GUfh7rrIyIOxytXWNv20s3jKPfuF3cu19exToHjf29N51U-7qULQLzK2YqkbWoREj2jimr7YtVYXl64-DV0cb_VZ5A3RTq2Pe70WPkPYmmkHnjtDeNvA8fpNQs33kepIhi3j6xlwz9xc4eTetg_9CHWTS"/>
+<div class="absolute top-4 left-4 bg-tertiary-fixed/90 backdrop-blur-sm text-on-tertiary-fixed-variant px-4 py-1 rounded-full font-label-sm">Joyful Moments</div>
+</div>
+<div class="px-2">
+<h3 class="font-headline-md text-headline-md text-primary">Outdoor Discovery</h3>
+<p class="font-body-md text-body-md text-tertiary mt-2">Connecting with nature in our expansive blossom garden, where lessons are hidden in the wind and soil.</p>
+</div>
+<div class="floating-doodle -right-4 -top-4 text-secondary-fixed opacity-60">
+<span class="material-symbols-outlined text-[40px]">nest_eco_leaf</span>
+</div>
+</div>
+<!-- Gardening -->
+<div class="md:col-span-5 group relative overflow-hidden rounded-xl glass-card p-4 hover:translate-y-[-4px] transition-transform duration-500 shadow-[0_10px_30px_rgba(139,92,246,0.1)]">
+<div class="relative h-[500px] w-full rounded-lg overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="Close up of a small child's hands gently planting a seedling in soft, rich brown earth. Soft, golden hour sunlight illuminates the scene, highlighting water droplets on the leaves. The setting is an organic, artisanal school garden with pastel-colored terracotta pots in the blurred background, evoking a nurturing and tactile educational experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAddLrMJNfkVIBqs2FhGzDE6pW4Ut3LndNHuYphgSGnQ72O2hcJgPZfml7_oQEKV8RDtFR_wrCDeMn9Dv7_G0BSsfP9pCY9ynkbxEiADZUlQHxN4AFagb97Hbz8QMPrXRd5nkbK-aYV4ozWFNDngKw_v9MNbHEVvStI8q2U6GGJ22GIGk2C1Izep2XB0cnUAvdbf5HjjZ6pWQ6Bf7K4zpic2ld9ApuS4Vd5l3P4Hib2_GqUTuOmbVs2UJDP9RyTxwk9FiLtFxMXDL7O"/>
+<div class="absolute top-4 left-4 bg-secondary-fixed/90 backdrop-blur-sm text-on-secondary-fixed-variant px-4 py-1 rounded-full font-label-sm">Creative Activities</div>
+</div>
+<div class="px-2">
+<h3 class="font-headline-md text-headline-md text-primary">Little Gardeners</h3>
+<p class="font-body-md text-body-md text-tertiary mt-2">Nurturing patience and care as students tend to their own vegetable patches.</p>
+</div>
+</div>
+<!-- Reading Nook -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl glass-card p-4 hover:translate-y-[-4px] transition-transform duration-500 shadow-[0_10px_30px_rgba(139,92,246,0.1)]">
+<div class="relative h-72 w-full rounded-lg overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A cozy, sun-drenched reading nook inside a classroom with large windows. There are soft lavender beanbags and low wooden shelves filled with colorful picture books. A young child is deeply focused, sitting among pillows with an open book. The lighting is bright and airy, with subtle dust motes dancing in the light, creating a dreamy, literary atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3u_M83yYb9MTm4qY0DG5uu7OQ_umGzQDwWv0FeLZ7uAEQw1vFVEag9aDsm1VfvrrTHKrqbzutRUskgmak78GWK_Ydj7npQj7J-8i2ihFR5XmSLAEVh1t964XHidKL1xAMVwufM_B7MeKUbHIhxStUEV5AcH7J7nhfU9sQVNHpjDqzohW1QcPJxDMFY6kbcCn8ZKu5gAUycZ7ZMdcVTgjk48yW8WweaIN2059Jio1UYQeikaDKlZMsYov9gavbsAHfUbUHIh4e_ybd"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary px-2">Quiet Wonder</h3>
+<div class="floating-doodle -left-2 bottom-10 text-primary-fixed-dim opacity-40">
+<span class="material-symbols-outlined text-[32px]">auto_stories</span>
+</div>
+</div>
+<!-- Art & Craft -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl glass-card p-4 hover:translate-y-[-4px] transition-transform duration-500 shadow-[0_10px_30px_rgba(139,92,246,0.1)]">
+<div class="relative h-72 w-full rounded-lg overflow-hidden mb-6 flex gap-4">
+<div class="w-2/3 h-full rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="An artistic scene of vibrant watercolor paintings drying on a wooden table. Brushes and jars of pastel-colored water are scattered around, along with colorful splatters. The light is diffused and soft, coming from high-arched windows. The mood is creative and messy yet beautifully curated, reflecting a joyful art and craft session at a premium school." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3_cWzbTDgLi9obEy2zk4oTQdU1-OPw_zahKaNNTLCILqfHcaGez1tcKf_zQ2U1gzjmacqhNv3wDc-bL2VZNr1d1-AapimvbGaFLA9HAdeH9NTXb_ZL2_mmVHkgCxFnZW4D0hg5pRpK6XO9T2BZFmDah2O3PN800oGtRJuqo4_TI9qWfXTyWnOtbrqzWPzmBy_IPctNG82KaLRe_Fz1plAx6AF_PIYi2QFBtaZaq1iKPcxWcmXyEJkGGzF3VGhBwMLfR243JheS7sY"/>
+</div>
+<div class="w-1/3 h-full flex flex-col gap-4">
+<div class="h-1/2 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A happy diverse student smiling while holding a colorful clay model. High-key lighting, bright school studio setting with soft focus background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5pPtwt6X435hkpRYUbUFEPl83qlQ476w3H56i83gAZj0n5NucppF91JDaps9UQsylp0LW_okl2V6YK-0huti4Kqb8HIAd0QTOO88XFO1i_Y7gg7ac_kWzRAt2v32pSBQbGQI1LFTS7n9mYZynk3DwHxEDslZ_Av4O-4pIFUopNOcic9nh7gBJQW1YFqQvGc1YylfR9Chlgc60_s0yzjQbTcBlVYOsXnTqWM1EbvmQksdFwHEbykqm_YLQSanAjA2h7y69v2H9gZ6q"/>
+</div>
+<div class="h-1/2 rounded-lg bg-primary-fixed/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[48px]">palette</span>
+</div>
+</div>
+</div>
+<div class="flex justify-between items-end px-2">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Artisan Studios</h3>
+<p class="font-body-md text-body-md text-tertiary mt-2">Where imagination takes flight through paint, clay, and mixed media.</p>
+</div>
+<span class="bg-primary-fixed/50 text-on-primary-fixed px-4 py-1 rounded-full font-label-sm">Creative Activities</span>
+</div>
+</div>
+<!-- Classroom Learning -->
+<div class="md:col-span-6 group relative overflow-hidden rounded-xl glass-card p-4 hover:translate-y-[-4px] transition-transform duration-500 shadow-[0_10px_30px_rgba(139,92,246,0.1)]">
+<div class="relative h-80 w-full rounded-lg overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A modern, minimalist classroom with high ceilings and natural wood furniture. Students are engaged in self-directed activities using Montessori wooden toys and beads. The environment is organized and calm, filled with soft light and a palette of warm ivories and muted lavenders. The scene conveys a sophisticated, peaceful learning atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUiHC7mP-D6uSbaZJ3-OZaijUdX6anqcPFmedDkHgsu111rlz2gcZ9wQ7x-aqkgIe5Dkd2jdGIQpdEvaOIXDRg_TGQEIFvR0CxBneRJG5ImQkvRyCZz3lafl11lLSYRCubn1KJlic34hSgxWGKxdG6EoA2ZxRyhVKIkCp6bpc-rcc6ggnZ2lr525lUrjnR2qF9LwaXJHUWOrRoGEijhgGSqXXsBlxhXktaakLDVxBNXm6q320MkzA5x3nfNrYymhRo-vqq_gZMug-m"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary px-2">Curated Spaces</h3>
+<p class="font-body-md text-body-md text-tertiary mt-2 px-2">Thoughtfully designed classrooms that inspire focus and independent exploration.</p>
+</div>
+<!-- Group Activities -->
+<div class="md:col-span-6 group relative overflow-hidden rounded-xl glass-card p-4 hover:translate-y-[-4px] transition-transform duration-500 shadow-[0_10px_30px_rgba(139,92,246,0.1)]">
+<div class="relative h-80 w-full rounded-lg overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A group of joyful, diverse young students holding hands and laughing in a bright, modern school hallway. The walls are decorated with soft-tactile textile art and notebook sketches. The lighting is ethereal and warm, casting long soft shadows. The children represent a sense of friendship, safety, and collective happiness in a high-end educational setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNSq-mShBklnz0QwFWbkkuCRzvyYvE8YlRMRL63eg-V3xIokDJVgCVxIgkCHfTUfMciu8Pis7zXztUtkZqPNHEfDMv8rnUHiJ4gJ2jp1K4IE9VbswwfwVCcu4IxekS15edFFdsRXzBc0itcjpW_j6dK4Off9znu1y91R3uXYMUs2u-EpD11LA9UXR58m-aO87E1LlVA70YQxOYU4jKQ5MBjcq7feXbXL9VGiTjCaJTHcqMA0omif3zmSWdEiEVgtxDniWXpyn0Wuwd"/>
+<div class="absolute bottom-4 right-4 bg-primary-container text-on-primary-container px-4 py-1 rounded-full font-label-sm">Joyful Moments</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary px-2">Shared Hearts</h3>
+<p class="font-body-md text-body-md text-tertiary mt-2 px-2">Building emotional intelligence and lifelong friendships through collaborative play.</p>
+</div>
+</div>
+<!-- Quote Section -->
+<div class="mt-32 glass-card rounded-xl p-12 text-center relative overflow-hidden">
+<div class="floating-doodle -left-10 -top-10 text-secondary opacity-10">
+<span class="material-symbols-outlined text-[120px]">format_quote</span>
+</div>
+<p class="font-display-lg text-headline-md text-secondary italic relative z-20">"Education is a natural process carried out by the child and is not acquired by listening to words but by experiences in the environment."</p>
+<p class="mt-6 font-label-sm text-primary uppercase tracking-widest">— Maria Montessori</p>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-12 px- gutter flex flex-col items-center gap-8 bg-gradient-to-b from-surface to-secondary-fixed/30 border-t border-outline-variant/30 mt-20">
+<div class="font-display-lg text-headline-md text-primary">Sasha School of Life</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors duration-300" href="#">Philosophy</a>
+<a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors duration-300" href="#">Curriculum</a>
+<a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors duration-300" href="#">Faculty</a>
+<a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors duration-300" href="#">Careers</a>
+<a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors duration-300" href="#">Privacy Policy</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:shadow-md transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:shadow-md transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:shadow-md transition-all" href="#">
+<span class="material-symbols-outlined">call</span>
+</a>
+</div>
+<p class="font-body-md text-body-md text-secondary opacity-80 text-center">
+            © 2024 Sasha School of Life. Nurturing every step of the journey.
+        </p>
+</footer>
+<!-- Interactive Script for micro-interactions -->
+<script>
+        document.addEventListener('mousemove', (e) => {
+            const doodles = document.querySelectorAll('.floating-doodle');
+            const mouseX = e.clientX / window.innerWidth;
+            const mouseY = e.clientY / window.innerHeight;
+
+            doodles.forEach((doodle, index) => {
+                const factor = (index + 1) * 20;
+                const x = (mouseX - 0.5) * factor;
+                const y = (mouseY - 0.5) * factor;
+                doodle.style.transform = `translate(${x}px, ${y}px) rotate(${x/10}deg)`;
+            });
+        });
+
+        // Simple scroll reveal for cards
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700', 'ease-out');
+            observer.observe(card);
+        });
+    </script>
+</body></html>

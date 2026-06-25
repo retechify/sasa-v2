@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admissions | Sasha School of Life</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .cloud-mask {
+            clip-path: url(#cloud-clip);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .purple-glass {
+            background: rgba(132, 85, 239, 0.1);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(132, 85, 239, 0.2);
+        }
+        .floating {
+            animation: floating 6s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .sparkle-anim {
+            animation: sparkle 2s ease-in-out infinite;
+        }
+        @keyframes sparkle {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+        body {
+            background-color: #fef7ff;
+            background-image: radial-gradient(circle at 10% 20%, rgba(208, 188, 255, 0.15) 0%, transparent 40%),
+                              radial-gradient(circle at 90% 80%, rgba(253, 208, 234, 0.2) 0%, transparent 40%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#384956",
+                        "on-primary-fixed-variant": "#5516be",
+                        "surface-container-highest": "#e7e0ed",
+                        "primary": "#6b38d4",
+                        "inverse-primary": "#d0bcff",
+                        "tertiary-container": "#657785",
+                        "secondary-fixed": "#ffd8ed",
+                        "secondary-fixed-dim": "#e5bad3",
+                        "on-secondary-fixed": "#2c1325",
+                        "on-primary-container": "#fffbff",
+                        "primary-container": "#8455ef",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#fef7ff",
+                        "on-surface-variant": "#494454",
+                        "surface-container-low": "#f8f1fe",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#ded7e4",
+                        "tertiary-fixed-dim": "#b7c9d9",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "surface": "#fef7ff",
+                        "surface-container": "#f3ebf8",
+                        "background": "#fef7ff",
+                        "tertiary": "#4d5e6c",
+                        "surface-variant": "#e7e0ed",
+                        "tertiary-fixed": "#d3e5f6",
+                        "inverse-surface": "#322f39",
+                        "on-background": "#1d1a23",
+                        "on-secondary-fixed-variant": "#5c3d51",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#1d1a23",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#ede5f3",
+                        "secondary": "#765469",
+                        "inverse-on-surface": "#f5eefb",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#cbc3d7",
+                        "on-tertiary-fixed": "#0c1d29",
+                        "on-secondary-container": "#79576c",
+                        "primary-fixed": "#e9ddff",
+                        "primary-fixed-dim": "#d0bcff",
+                        "outline": "#7b7486",
+                        "surface-tint": "#6d3bd7",
+                        "on-primary-fixed": "#23005c",
+                        "on-tertiary-container": "#fcfcff",
+                        "secondary-container": "#fdd0ea"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "cloud-overlap": "-40px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "margin-desktop": "48px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["DM Sans"],
+                        "display-lg-mobile": ["Quicksand"],
+                        "display-lg": ["Quicksand"],
+                        "headline-md": ["Quicksand"],
+                        "body-md": ["DM Sans"],
+                        "body-lg": ["DM Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["13px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="overflow-x-hidden">
+<!-- Cloud Clipping Path for Hero -->
+<svg class="absolute" height="0" width="0">
+<defs>
+<clippath clippathunits="objectBoundingBox" id="cloud-clip">
+<path d="M.25.1C.15.1.05.2 0 .35c0 .2.1.35.25.35h.5c.15 0 .25-.15.25-.35 0-.15-.1-.25-.2-.25-.02-.1-.13-.2-.3-.2C.38-.1.28 0 .25.1z" transform="scale(1, 1.2) translate(0, -0.1)"></path>
+</clippath>
+</defs>
+</svg>
+<!-- Navigation Shell -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-8 py-3 rounded-full mt-6 mx-auto w-[90%] max-w-container-max bg-surface/60 backdrop-blur-xl border border-white/40 shadow-md shadow-primary/10">
+<div class="font-display-lg text-[24px] text-primary font-bold">Sasha School of Life</div>
+<div class="hidden md:flex gap-8">
+<a class="text-on-surface-variant font-body-md text-body-md hover:scale-105 transition-transform duration-300 hover:text-primary-container" href="#">Philosophy</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:scale-105 transition-transform duration-300 hover:text-primary-container" href="#">Programs</a>
+<a class="text-primary font-bold border-b-2 border-primary font-body-md text-body-md" href="#">Admissions</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:scale-105 transition-transform duration-300 hover:text-primary-container" href="#">Campus</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:scale-105 transition-transform duration-300 hover:text-primary-container" href="#">Community</a>
+</div>
+<button class="bg-primary-container text-white px-6 py-2 rounded-full font-label-sm text-label-sm hover:scale-105 transition-transform">Book a Campus Visit</button>
+</nav>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="relative px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-20 flex flex-col items-center text-center">
+<!-- Decorative Doodles -->
+<span class="material-symbols-outlined absolute top-10 left-10 text-primary-fixed-dim text-6xl opacity-40 floating" style="font-variation-settings: 'FILL' 1;">cloud</span>
+<span class="material-symbols-outlined absolute top-20 right-20 text-secondary-fixed text-4xl opacity-50 sparkle-anim">auto_awesome</span>
+<span class="material-symbols-outlined absolute bottom-10 left-1/4 text-primary opacity-30 floating" style="animation-delay: 2s;">star</span>
+<div class="relative w-full max-w-2xl aspect-[4/3] mb-12">
+<div class="absolute inset-0 bg-gradient-to-tr from-secondary-fixed via-primary-fixed to-tertiary-fixed rounded-full blur-3xl opacity-30 animate-pulse"></div>
+<img class="w-full h-full object-cover rounded-[5rem] shadow-2xl relative z-10 border-8 border-white/50" data-alt="A portrait of a radiant, smiling young child with soft sunlight hitting their face, set within a whimsical cloud-shaped frame. The background is a dreamy, ethereal blend of watercolor rainbows in soft lavender, peach, and sky blue. The overall mood is nurturing and serene, capturing the pure joy of childhood discovery in a premium educational setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIGT1TUUdUSxnfzuBvoaueoZDkMW4ZT5sSrN63DXqKHCNswB0WXPPdP1-BJ2EckADeaFr7OO13K7JjSJvB4jLT4vA5jAKbdV6tEWRo6gHZvJXSJxG5Hr8Ngfs8lRLHjLpuX6Vm-TjkoAA2YFV1FnpTHUysQawk69WynCA3SqP0LiTZexLBsHqxYf4lyUVGeGgzjEjak-FYYzVlwfnORqYoBP7FerxZqqBq-UZFBXCd_K4nKESodxwNnBSphs8HkJQkgsO6STLd93Kk"/>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6 max-w-3xl">Begin Their Beautiful Learning Journey</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-10">We invite you to explore a world where curiosity is nurtured, and every dream is given the space to take flight. Admissions for the 2024 academic year are now open.</p>
+<div class="flex flex-col md:flex-row gap-6">
+<button class="bg-gradient-to-r from-[#8B5CF6] to-[#C4B5FD] text-white px-10 py-4 rounded-full font-headline-md text-headline-md shadow-lg shadow-primary/20 hover:scale-105 transition-transform">Start Application</button>
+<button class="bg-white border-2 border-primary/20 text-primary px-10 py-4 rounded-full font-headline-md text-headline-md hover:bg-surface transition-colors">Request Prospectus</button>
+</div>
+</section>
+<!-- Process Timeline -->
+<section class="py-24 bg-surface-container-low/50 relative overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-20">
+<h2 class="font-display-lg text-headline-md text-primary mb-2">The Path to Sasha</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Four gentle steps to becoming part of our family.</p>
+</div>
+<div class="relative flex flex-col md:flex-row justify-between items-start gap-12">
+<!-- Curved Connector (SVG) - Visible on Desktop -->
+<svg class="absolute top-1/4 left-0 w-full hidden md:block h-24" fill="none" viewbox="0 0 1000 100">
+<path class="text-primary-fixed-dim" d="M50 50 C 250 10, 350 90, 500 50 C 650 10, 750 90, 950 50" stroke="currentColor" stroke-dasharray="8 8" stroke-width="2"></path>
+</svg>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center flex-1 group">
+<div class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform border border-primary-fixed relative mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">mail</span>
+<span class="absolute -top-2 -right-2 w-8 h-8 bg-secondary-fixed rounded-full flex items-center justify-center font-bold text-primary text-sm">1</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Enquiry</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Tell us about your little one and receive our digital prospectus.</p>
+<span class="material-symbols-outlined absolute -top-10 text-secondary-fixed-dim sparkle-anim">star</span>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center flex-1 group">
+<div class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform border border-primary-fixed relative mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">map</span>
+<span class="absolute -top-2 -right-2 w-8 h-8 bg-secondary-fixed rounded-full flex items-center justify-center font-bold text-primary text-sm">2</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Campus Visit</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Walk through our sun-drenched gardens and meet our educators.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center flex-1 group">
+<div class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform border border-primary-fixed relative mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">edit_document</span>
+<span class="absolute -top-2 -right-2 w-8 h-8 bg-secondary-fixed rounded-full flex items-center justify-center font-bold text-primary text-sm">3</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Registration</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Submit documentation through our seamless portal.</p>
+<span class="material-symbols-outlined absolute -bottom-10 text-primary-fixed sparkle-anim">colors_spark</span>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 flex flex-col items-center text-center flex-1 group">
+<div class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform border border-primary-fixed relative mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">verified</span>
+<span class="absolute -top-2 -right-2 w-8 h-8 bg-secondary-fixed rounded-full flex items-center justify-center font-bold text-primary text-sm">4</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Confirmation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Welcome home! Your journey with Sasha begins here.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Criteria & Resources -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<!-- Criteria Column -->
+<div>
+<h2 class="font-display-lg text-headline-md text-primary mb-12">Admission Criteria</h2>
+<div class="space-y-10">
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container">child_care</span>
+</div>
+<div>
+<h4 class="font-headline-md text-body-lg text-on-surface font-bold">Age Eligibility</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Nurturing children from 2.5 to 6 years of age in our primary cycles.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary-fixed">calendar_today</span>
+</div>
+<div>
+<h4 class="font-headline-md text-body-lg text-on-surface font-bold">Intake Periods</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Main intake in August; rolling admissions based on availability.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 rounded-2xl bg-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed">diversity_3</span>
+</div>
+<div>
+<h4 class="font-headline-md text-body-lg text-on-surface font-bold">Inclusivity</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We celebrate diverse neurotypes and cultural backgrounds.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-fixed">favorite</span>
+</div>
+<div>
+<h4 class="font-headline-md text-body-lg text-on-surface font-bold">Parent Alignment</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Families who resonate with the Montessori philosophy and value emotional growth.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Resources Column -->
+<div class="purple-glass p-12 rounded-xl relative overflow-hidden">
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<h2 class="font-display-lg text-headline-md text-primary mb-8">Admissions Resources</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-10">Everything you need to make an informed decision for your child's future.</p>
+<div class="space-y-4">
+<a class="flex items-center justify-between p-5 bg-white/40 hover:bg-white/60 transition-colors rounded-lg group" href="#">
+<span class="font-body-lg text-body-lg text-on-surface">Fee Structure 2024-25</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">download</span>
+</a>
+<a class="flex items-center justify-between p-5 bg-white/40 hover:bg-white/60 transition-colors rounded-lg group" href="#">
+<span class="font-body-lg text-body-lg text-on-surface">Parent Handbook</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">menu_book</span>
+</a>
+<a class="flex items-center justify-between p-5 bg-white/40 hover:bg-white/60 transition-colors rounded-lg group" href="#">
+<span class="font-body-lg text-body-lg text-on-surface">Financial Aid Policy</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">account_balance_wallet</span>
+</a>
+</div>
+<div class="mt-12 p-6 border border-primary/20 rounded-lg bg-primary/5">
+<p class="font-label-sm text-label-sm text-primary mb-2 uppercase tracking-widest">Admissions Office</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Monday – Friday: 9:00 AM – 4:00 PM</p>
+<p class="font-body-md text-body-md text-primary font-bold mt-2">admissions@sashaschool.edu</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-24 bg-white relative">
+<div class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-headline-md text-primary mb-4">Frequent Questions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Find answers to the most common thoughts families have.</p>
+</div>
+<div class="space-y-4">
+<details class="group border border-outline-variant/30 rounded-lg overflow-hidden glass-card transition-all" open="">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-headline-md text-body-lg text-on-surface">When should we apply?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-body-md text-on-surface-variant">
+                            We recommend applying at least 6 months prior to your intended start date. However, we accept rolling applications throughout the year depending on seat availability.
+                        </div>
+</details>
+<details class="group border border-outline-variant/30 rounded-lg overflow-hidden glass-card transition-all">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-headline-md text-body-lg text-on-surface">Is there a sibling discount?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-body-md text-on-surface-variant">
+                            Yes, we offer a 10% discount on tuition fees for the second child and subsequent siblings enrolled simultaneously at Sasha School.
+                        </div>
+</details>
+<details class="group border border-outline-variant/30 rounded-lg overflow-hidden glass-card transition-all">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-headline-md text-body-lg text-on-surface">How are classroom groups structured?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-body-md text-on-surface-variant">
+                            Following the Montessori philosophy, we use mixed-age classrooms which allows younger children to learn from older peers and older children to reinforce their knowledge by mentoring.
+                        </div>
+</details>
+<details class="group border border-outline-variant/30 rounded-lg overflow-hidden glass-card transition-all">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-headline-md text-body-lg text-on-surface">What is the teacher-student ratio?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 font-body-md text-body-md text-on-surface-variant">
+                            We maintain a strict 1:8 ratio for our youngest learners and 1:12 for our older primary groups to ensure personalized attention and safety.
+                        </div>
+</details>
+</div>
+</div>
+</section>
+<!-- Visit Our Campus -->
+<section class="relative h-[600px] w-full flex items-center justify-center">
+<div class="absolute inset-0 bg-surface-dim z-0 overflow-hidden">
+<img class="w-full h-full object-cover opacity-30 grayscale contrast-125" data-alt="A stylized map overlay showing a peaceful green valley with soft watercolor artistic marks indicating the school's location. The image is bright and minimalist, blending cartography with dreamlike digital painting techniques, using shades of sage green, soft lavender, and bone white." data-location="Serenity Valley" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9cTSRjL1v_IbQCWG_gQbK3XS5OpklcVNdR46ze0yXtUKfEzlb5NuNJ9DmkFXYGDAjVyxx5Wr5bkYhqxfwQF-uu1WWwVqUq-Asgc5KhCJ9hJphmNL-tyfOrL3xUfFXtK59D22M50jxiVECkr-Qs3EH1Zql3pbKoFW164qTGC9vSBjpXsKbtctFHKQYCzIufwI7f7UeuOBFP_XJMu7EKHzwOM4m3Opkgt-p7UG3IuENDkCJPAdS1ir17o9wO5eyAIrXPdJ3omqFudvR"/>
+</div>
+<div class="relative z-10 glass-card p-10 md:p-16 rounded-[3rem] shadow-2xl max-w-2xl w-[90%] text-center">
+<h2 class="font-display-lg text-headline-md text-primary mb-6">Experience Sasha</h2>
+<div class="flex flex-col items-center gap-4 mb-10">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="font-body-lg">123 Ethereal Lane, Serenity Valley, CA 90210</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">call</span>
+<span class="font-body-lg">(555) 123-4567</span>
+</div>
+</div>
+<button class="bg-primary text-white px-12 py-5 rounded-full font-headline-md text-headline-md hover:scale-105 transition-transform shadow-xl shadow-primary/20">Book Your Visit Today</button>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 bg-gradient-to-b from-white to-surface-container-low text-center px-margin-mobile">
+<div class="max-w-2xl mx-auto">
+<span class="material-symbols-outlined text-primary-fixed-dim text-5xl mb-6 sparkle-anim">stars</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-on-surface mb-6">Ready to join our family?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">Spaces are limited for the upcoming term. Secure your child's place in our community of discovery.</p>
+<div class="flex flex-col md:flex-row justify-center gap-6">
+<button class="bg-gradient-to-r from-primary to-primary-container text-white px-12 py-5 rounded-full font-headline-md text-headline-md hover:scale-105 transition-transform shadow-xl shadow-primary/20">Nurture Connection</button>
+<button class="bg-white border-2 border-outline-variant text-on-surface-variant px-12 py-5 rounded-full font-headline-md text-headline-md hover:bg-surface-container transition-colors">Request a Callback</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low pt-20 pb-10 border-t border-outline-variant/30 flex flex-col items-center gap-8 px-margin-mobile md:px-margin-desktop w-full">
+<div class="w-full max-w-container-max flex flex-col md:flex-row justify-between items-center gap-10">
+<div class="font-display-lg text-headline-md text-primary">Sasha School of Life</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors" href="#">Careers</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors" href="#">Contact Us</a>
+</div>
+</div>
+<div class="w-full max-w-container-max text-center md:text-left mt-10 pt-10 border-t border-outline-variant/10">
+<p class="text-on-surface-variant font-body-md text-body-md">© 2024 Sasha School of Life. Nurturing the dream of discovery.</p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for smooth scrolling or hover effects
+        document.querySelectorAll('details').forEach((detail) => {
+            detail.addEventListener('click', (e) => {
+                // If opening, close others
+                if (!detail.open) {
+                    document.querySelectorAll('details').forEach((other) => {
+                        if (other !== detail) other.removeAttribute('open');
+                    });
+                }
+            });
+        });
+    </script>
+</body></html>

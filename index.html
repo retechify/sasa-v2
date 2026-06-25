@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Sasha School of Life - Home</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4d5e6c",
+                    "inverse-surface": "#322f39",
+                    "inverse-on-surface": "#f5eefb",
+                    "on-primary-container": "#fffbff",
+                    "tertiary-fixed": "#d3e5f6",
+                    "secondary-fixed-dim": "#e5bad3",
+                    "on-primary-fixed-variant": "#5516be",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#d0bcff",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e7e0ed",
+                    "surface-container": "#f3ebf8",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#6d3bd7",
+                    "surface-container-high": "#ede5f3",
+                    "secondary-container": "#fdd0ea",
+                    "on-secondary-fixed-variant": "#5c3d51",
+                    "surface": "#fef7ff",
+                    "background": "#fef7ff",
+                    "secondary-fixed": "#ffd8ed",
+                    "primary-fixed": "#e9ddff",
+                    "on-primary-fixed": "#23005c",
+                    "on-surface-variant": "#494454",
+                    "on-tertiary-fixed": "#0c1d29",
+                    "surface-container-low": "#f8f1fe",
+                    "on-background": "#1d1a23",
+                    "primary-fixed-dim": "#d0bcff",
+                    "on-tertiary-fixed-variant": "#384956",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#b7c9d9",
+                    "surface-bright": "#fef7ff",
+                    "secondary": "#765469",
+                    "primary": "#6b38d4",
+                    "surface-container-highest": "#e7e0ed",
+                    "on-tertiary-container": "#fcfcff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1d1a23",
+                    "on-secondary-fixed": "#2c1325",
+                    "surface-dim": "#ded7e4",
+                    "outline": "#7b7486",
+                    "outline-variant": "#cbc3d7",
+                    "tertiary-container": "#657785",
+                    "on-error": "#ffffff",
+                    "primary-container": "#8455ef",
+                    "on-secondary-container": "#79576c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max": "1200px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "cloud-overlap": "-40px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Quicksand"],
+                    "headline-md": ["Quicksand"],
+                    "body-md": ["DM Sans"],
+                    "body-lg": ["DM Sans"],
+                    "label-sm": ["DM Sans"]
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .watercolor-gradient {
+            background: radial-gradient(circle at center, #ffd8ed 0%, #e9ddff 50%, #d3e5f6 100%);
+            filter: blur(60px);
+            opacity: 0.4;
+        }
+        .hero-rainbow {
+            background: linear-gradient(45deg, #ffd8ed, #e9ddff, #d3e5f6, #fdd0ea);
+            mask-image: radial-gradient(circle at 50% 100%, transparent 40%, black 41%);
+            -webkit-mask-image: radial-gradient(circle at 50% 100%, transparent 40%, black 41%);
+        }
+        .lavender-text-gradient {
+            background: linear-gradient(to right, #6b38d4, #8455ef);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .primary-pill {
+            background: linear-gradient(to right, #8B5CF6, #C4B5FD);
+            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.2);
+        }
+        .floating-cloud-bg {
+            position: absolute;
+            z-index: -1;
+            pointer-events: none;
+        }
+        .doodle-element {
+            position: absolute;
+            opacity: 0.3;
+            pointer-events: none;
+        }
+        body {
+            background-color: #fef7ff;
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+    <!-- Top Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-8 py-3 w-[90%] mx-auto bg-surface/60 backdrop-blur-md font-body-lg text-body-lg rounded-full mt-6 border border-white/40 shadow-[0_10px_30px_rgba(139,92,246,0.1)]" id="top-nav">
+        <a href="index.html" class="font-display-lg text-headline-md text-primary flex items-center gap-2 hover:opacity-90 transition-opacity">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">cloud</span>
+            <span class="tracking-tight">Sasha School of Life</span>
+        </a>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="text-primary font-bold border-b-2 border-primary pb-1 transition-all duration-300" href="index.html">Home</a>
+            <a class="text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="about.html">About</a>
+            <a class="text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="programs.html">Programs</a>
+            <a class="text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="campus-life.html">Campus Life</a>
+            <a class="text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="admissions.html">Admissions</a>
+        </div>
+        <a href="contact.html" class="primary-pill px-6 py-2.5 rounded-full text-white font-bold scale-95 active:scale-90 transition-transform text-center whitespace-nowrap">
+            Book a Campus Visit
+        </a>
+    </nav>
+
+    <!-- Main Content Canvas -->
+    <main class="relative pt-32">
+        <!-- Background Ornaments -->
+        <div class="watercolor-gradient absolute -top-20 -left-20 w-96 h-96 rounded-full"></div>
+        <div class="watercolor-gradient absolute top-1/2 -right-20 w-[500px] h-[500px] rounded-full"></div>
+
+        <!-- Hero Section -->
+        <section class="relative max-w-7xl mx-auto px-gutter py-20 flex flex-col items-center text-center overflow-visible">
+            <!-- Decorative Doodles -->
+            <span class="material-symbols-outlined doodle-element top-10 left-10 text-primary-fixed" style="font-size: 48px;">star_rate</span>
+            <span class="material-symbols-outlined doodle-element bottom-20 right-20 text-secondary-fixed" style="font-size: 64px;">flight_takeoff</span>
+            <span class="material-symbols-outlined doodle-element top-1/4 right-10 text-tertiary-fixed" style="font-size: 32px;">auto_awesome</span>
+            <div class="relative w-full max-w-4xl mb-12">
+                <!-- Rainbow Arc -->
+                <div class="hero-rainbow absolute -top-12 left-1/2 -translate-x-1/2 w-[120%] aspect-square opacity-20 rounded-full"></div>
+                <div class="relative z-10 mx-auto w-72 h-72 md:w-[480px] md:h-[480px] rounded-full overflow-hidden border-8 border-white shadow-xl">
+                    <img class="w-full h-full object-cover" alt="Two diverse children reading a picture book in a bright Montessori classroom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDayfCmynx3SjCplQ38FbHThLTqXW-dpWBDcgJhZ_A5QWmU8TDxi6_gGmJl5yKh-5xf9faoGKgAVvtFDdv8UodvAZK-j96ZYpXDURIg0LrBRDtqvlrxPMhhnZN9PF2Qzgd0hfo8C-CMFjPdVZolCEMi3AJUELcStFjvf6QgP3JZhqe0ubrxLhXYwLDl3kvzo8Y5Ojm2Y3snOunAnoVgIx7FF18LfXR1abRfQVFNrmAv20h-K6duLbsG9wcC8zWcbW02Bv6d4iep913T"/>
+                </div>
+            </div>
+            <h1 class="font-display-lg text-display-lg max-w-3xl mb-6 leading-tight">
+                Where Little Minds <span class="lavender-text-gradient">Bloom Beautifully</span>
+            </h1>
+            <p class="font-body-lg text-body-lg text-tertiary max-w-2xl mb-10">
+                A nurturing sanctuary where discovery meets tranquility. We foster emotional intelligence and academic curiosity in a sophisticated, play-based environment.
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center">
+                <a href="campus-life.html" class="primary-pill px-10 py-4 rounded-full text-white font-bold text-lg transition-transform hover:scale-105 active:scale-95 shadow-lg">
+                    Explore Campus
+                </a>
+                <a href="admissions.html" class="bg-white border-[1.5px] border-outline-variant/50 px-10 py-4 rounded-full text-primary font-bold text-lg transition-transform hover:scale-105 active:scale-95">
+                    Admissions Open
+                </a>
+            </div>
+        </section>
+
+        <!-- Bento Features Grid -->
+        <section class="max-w-7xl mx-auto px-gutter py-margin-desktop mb-32 relative">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="glass-card p-8 rounded-lg flex flex-col gap-4 group hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined">psychology</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface">Montessori Approach</h3>
+                    <p class="font-body-md text-body-md text-tertiary">Self-directed growth in a carefully curated environment that honors every child's pace.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass-card p-8 rounded-lg flex flex-col gap-4 group hover:-translate-y-1 transition-all duration-300 md:mt-8">
+                    <div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+                        <span class="material-symbols-outlined">auto_fix_high</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface">Holistic Learning</h3>
+                    <p class="font-body-md text-body-md text-tertiary">Nurturing the heart, hand, and mind through creative expression and academic rigor.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="glass-card p-8 rounded-lg flex flex-col gap-4 group hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+                        <span class="material-symbols-outlined">health_and_safety</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface">Safe &amp; Nurturing</h3>
+                    <p class="font-body-md text-body-md text-tertiary">A secure haven designed to evoke peace and emotional safety for every explorer.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="glass-card p-8 rounded-lg flex flex-col gap-4 group hover:-translate-y-1 transition-all duration-300 md:mt-8">
+                    <div class="w-12 h-12 rounded-full bg-primary-fixed-dim/30 flex items-center justify-center text-primary-container">
+                        <span class="material-symbols-outlined">forest</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface">Nature Friendly</h3>
+                    <p class="font-body-md text-body-md text-tertiary">Organic integration with outdoor spaces and biological curiosity at every turn.</p>
+                </div>
+            </div>
+            <!-- Floating Cloud Divider -->
+            <div class="absolute -bottom-24 left-0 w-full overflow-hidden pointer-events-none">
+                <svg class="w-full fill-white/80" viewbox="0 0 1440 320">
+                    <path d="M0,192C80,213.3,240,256,400,250.7C560,245,720,192,880,181.3C1040,171,1200,203,1360,208C1440,210.7,1520,213.3,1600,213.3L1600,320L1440,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,0,320Z"></path>
+                </svg>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-16 px-gutter flex flex-col items-center gap-8 bg-gradient-to-b from-surface to-secondary-fixed/30 border-t border-outline-variant/30">
+        <a href="index.html" class="font-display-lg text-headline-md text-primary flex items-center gap-2 hover:opacity-90 transition-opacity">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">cloud</span>
+            <span class="tracking-tight">Sasha School of Life</span>
+        </a>
+        <div class="flex flex-wrap justify-center gap-8 text-body-md font-body-md">
+            <a class="text-tertiary-container hover:text-primary transition-colors" href="about.html">Philosophy</a>
+            <a class="text-tertiary-container hover:text-primary transition-colors" href="programs.html">Curriculum</a>
+            <a class="text-tertiary-container hover:text-primary transition-colors" href="about.html#faculty">Faculty</a>
+            <a class="text-tertiary-container hover:text-primary transition-colors" href="contact.html">Careers</a>
+            <a class="text-tertiary-container hover:text-primary transition-colors" href="#">Privacy Policy</a>
+        </div>
+        <p class="font-body-md text-body-md text-tertiary opacity-80">
+            © 2024 Sasha School of Life. Nurturing every step of the journey.
+        </p>
+        <div class="flex gap-4">
+            <div class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-tertiary-container hover:bg-primary-container hover:text-white transition-all cursor-pointer">
+                <span class="material-symbols-outlined" style="font-size: 20px;">public</span>
+            </div>
+            <div class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-tertiary-container hover:bg-primary-container hover:text-white transition-all cursor-pointer">
+                <span class="material-symbols-outlined" style="font-size: 20px;">mail</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Micro-interaction for the navbar on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('top-nav');
+            if (nav) {
+                if (window.scrollY > 20) {
+                    nav.classList.add('shadow-md');
+                    nav.classList.remove('mt-6');
+                    nav.classList.add('mt-2');
+                    nav.style.width = '95%';
+                } else {
+                    nav.classList.remove('shadow-md');
+                    nav.classList.add('mt-6');
+                    nav.classList.remove('mt-2');
+                    nav.style.width = '90%';
+                }
+            }
+        });
+
+        // Atmospheric effect: gentle floating of doodles
+        const doodles = document.querySelectorAll('.doodle-element');
+        doodles.forEach((doodle, index) => {
+            doodle.style.transition = 'transform 3s ease-in-out';
+            setInterval(() => {
+                const x = Math.random() * 20 - 10;
+                const y = Math.random() * 20 - 10;
+                doodle.style.transform = `translate(${x}px, ${y}px) rotate(${x}deg)`;
+            }, 3000 + (index * 500));
+        });
+    </script>
+</body>
+</html>

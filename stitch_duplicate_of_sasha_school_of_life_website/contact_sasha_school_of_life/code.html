@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | Sasha School of Life</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4d5e6c",
+                    "inverse-surface": "#322f39",
+                    "inverse-on-surface": "#f5eefb",
+                    "on-primary-container": "#fffbff",
+                    "tertiary-fixed": "#d3e5f6",
+                    "secondary-fixed-dim": "#e5bad3",
+                    "on-primary-fixed-variant": "#5516be",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#d0bcff",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e7e0ed",
+                    "surface-container": "#f3ebf8",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#6d3bd7",
+                    "surface-container-high": "#ede5f3",
+                    "secondary-container": "#fdd0ea",
+                    "on-secondary-fixed-variant": "#5c3d51",
+                    "surface": "#fef7ff",
+                    "background": "#fef7ff",
+                    "secondary-fixed": "#ffd8ed",
+                    "primary-fixed": "#e9ddff",
+                    "on-primary-fixed": "#23005c",
+                    "on-surface-variant": "#494454",
+                    "on-tertiary-fixed": "#0c1d29",
+                    "surface-container-low": "#f8f1fe",
+                    "on-background": "#1d1a23",
+                    "primary-fixed-dim": "#d0bcff",
+                    "on-tertiary-fixed-variant": "#384956",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#b7c9d9",
+                    "surface-bright": "#fef7ff",
+                    "secondary": "#765469",
+                    "primary": "#6b38d4",
+                    "surface-container-highest": "#e7e0ed",
+                    "on-tertiary-container": "#fcfcff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1d1a23",
+                    "on-secondary-fixed": "#2c1325",
+                    "surface-dim": "#ded7e4",
+                    "outline": "#7b7486",
+                    "outline-variant": "#cbc3d7",
+                    "tertiary-container": "#657785",
+                    "on-error": "#ffffff",
+                    "primary-container": "#8455ef",
+                    "on-secondary-container": "#79576c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max": "1200px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "cloud-overlap": "-40px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Quicksand"],
+                    "display-lg": ["Quicksand"],
+                    "headline-md": ["Quicksand"],
+                    "body-md": ["DM Sans"],
+                    "body-lg": ["DM Sans"],
+                    "label-sm": ["DM Sans"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "label-sm": ["13px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        
+        .floating-doodle {
+            position: absolute;
+            pointer-events: none;
+            opacity: 0.4;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        .rainbow-arc {
+            background: radial-gradient(circle at 50% 100%, transparent 40%, rgba(139, 92, 246, 0.05) 45%, rgba(253, 208, 234, 0.05) 55%, transparent 60%);
+            width: 200%;
+            height: 100%;
+            position: absolute;
+            top: -20%;
+            left: -50%;
+            z-index: -1;
+        }
+
+        .cloud-layer {
+            position: absolute;
+            width: 100%;
+            height: 400px;
+            bottom: 0;
+            background: linear-gradient(to top, #fef7ff 0%, transparent 100%);
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-8 py-3 w-[90%] mx-auto bg-surface/60 backdrop-blur-md text-primary font-body-lg text-body-lg rounded-full mt-6 border border-white/40 shadow-[0_10px_30px_rgba(139,92,246,0.1)]">
+<div class="font-display-lg text-headline-md text-primary">Sasha School of Life</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="#">Home</a>
+<a class="text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="#">About</a>
+<a class="text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="#">Programs</a>
+<a class="text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="#">Campus Life</a>
+<a class="text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="#">Admissions</a>
+</div>
+<button class="bg-gradient-to-r from-[#8B5CF6] to-[#C4B5FD] text-white px-6 py-2.5 rounded-full font-medium shadow-sm hover:scale-95 active:scale-90 transition-transform">
+            Book a Campus Visit
+        </button>
+</nav>
+<!-- Background Elements -->
+<div class="fixed inset-0 pointer-events-none -z-10">
+<div class="rainbow-arc"></div>
+<div class="cloud-layer"></div>
+<!-- Animated Doodles (Simulated with Material Symbols for performance) -->
+<span class="material-symbols-outlined floating-doodle text-primary" style="top: 15%; left: 10%; font-size: 48px;">auto_awesome</span>
+<span class="material-symbols-outlined floating-doodle text-secondary" style="top: 25%; right: 15%; font-size: 32px; animation-delay: 1s;">cloud</span>
+<span class="material-symbols-outlined floating-doodle text-tertiary" style="bottom: 30%; left: 20%; font-size: 40px; animation-delay: 2s;">cruelty_free</span>
+<span class="material-symbols-outlined floating-doodle text-primary-fixed-dim" style="bottom: 20%; right: 10%; font-size: 56px; animation-delay: 1.5s;">potted_plant</span>
+<span class="material-symbols-outlined floating-doodle text-secondary-fixed-dim" style="top: 50%; left: 5%; font-size: 36px; animation-delay: 0.5s;">draw</span>
+</div>
+<main class="relative pt-40 pb-20 px-gutter max-w-7xl mx-auto">
+<!-- Header -->
+<header class="text-center mb-20">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Start Your Journey</h1>
+<p class="font-body-lg text-body-lg text-tertiary max-w-2xl mx-auto">We're here to nurture your child's curiosity and support your family. Reach out to our team of dedicated educators.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Info Cards Section -->
+<div class="lg:col-span-5 grid grid-cols-1 gap-6">
+<!-- Contact Card 1 -->
+<div class="bg-secondary-fixed/40 p-8 rounded-lg border border-white/40 flex items-start gap-4 hover:translate-y-[-4px] transition-transform duration-300">
+<div class="bg-white/80 p-3 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">mail</span>
+</div>
+<div>
+<h3 class="font-headline-md text-secondary mb-1">Email Us</h3>
+<p class="font-body-md text-secondary">hello@sashaschool.edu</p>
+<p class="font-label-sm text-secondary-fixed-dim mt-2">Available Mon-Fri, 8am - 5pm</p>
+</div>
+</div>
+<!-- Contact Card 2 -->
+<div class="bg-tertiary-fixed/40 p-8 rounded-lg border border-white/40 flex items-start gap-4 hover:translate-y-[-4px] transition-transform duration-300">
+<div class="bg-white/80 p-3 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">call</span>
+</div>
+<div>
+<h3 class="font-headline-md text-tertiary mb-1">Call Us</h3>
+<p class="font-body-md text-tertiary">+1 (555) 123-4567</p>
+<p class="font-label-sm text-tertiary-fixed-dim mt-2">Direct line to Admissions</p>
+</div>
+</div>
+<!-- Contact Card 3 -->
+<div class="bg-primary-fixed/40 p-8 rounded-lg border border-white/40 flex items-start gap-4 hover:translate-y-[-4px] transition-transform duration-300">
+<div class="bg-white/80 p-3 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div>
+<h3 class="font-headline-md text-primary mb-1">Visit Campus</h3>
+<p class="font-body-md text-primary">123 Ethereal Lane,<br/>Wonderland District, CA 90210</p>
+</div>
+</div>
+<!-- Map Section (Simulated Image) -->
+<div class="rounded-lg overflow-hidden h-48 border border-white/40 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A stylized map representation of a peaceful school campus nestled among soft green rolling hills and lavender fields. The illustration uses a gentle pastel color palette of lavender, mint green, and pale peach to match the brand identity. The style is clean and modern with soft-tactile textures and floating cloud icons." data-location="Wonderland District" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALBnzc_yu_YvaOdknCwX3FrhptVvLbgvtLETy7BbmfQdcHJSO51AckpyXF0sc_e4x623TfFACEYdeXq1P7MSL2CghFrKrZ2CX0t6GmfHgV0oaAPrmvDGRbFDDu1Mmy_fw_G5P7rMgBZuAK2T5Pd4862WEPOfR-WB73U1p6z2e0ZRc7LTd7kkDF5cuBLW1C2obi44poktBXrZsgP0VzPAcyS1DfEsRzUZkvl5ePVDaluoaGcSqTWupH57nNmkJFGKIro7WcwZ4WipmM"/>
+</div>
+</div>
+<!-- Contact Form Section -->
+<div class="lg:col-span-7">
+<div class="glass-card p-8 md:p-12 rounded-xl shadow-[0_20px_50px_rgba(139,92,246,0.1)] border border-white/60">
+<h2 class="font-headline-md text-primary mb-8">Send us a Message</h2>
+<form action="#" class="space-y-6" onsubmit="event.preventDefault(); alert('Message sent! Our team will get back to you shortly.');">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-sm text-tertiary px-4" for="first_name">First Name</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/30 rounded-full px-6 py-3 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" id="first_name" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-tertiary px-4" for="last_name">Last Name</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/30 rounded-full px-6 py-3 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" id="last_name" required="" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-tertiary px-4" for="email">Email Address</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/30 rounded-full px-6 py-3 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" id="email" required="" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-tertiary px-4" for="interest">Primary Interest</label>
+<select class="w-full bg-surface-container-lowest border-outline-variant/30 rounded-full px-6 py-3 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all appearance-none" id="interest">
+<option>General Inquiry</option>
+<option>Preschool Programs</option>
+<option>Elementary Programs</option>
+<option>Admissions &amp; Enrollment</option>
+<option>Career Opportunities</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-tertiary px-4" for="message">Your Message</label>
+<textarea class="w-full bg-surface-container-lowest border-outline-variant/30 rounded-lg px-6 py-4 focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" id="message" required="" rows="4"></textarea>
+</div>
+<button class="w-full bg-gradient-to-r from-[#8B5CF6] to-[#C4B5FD] text-white font-headline-md py-4 rounded-full shadow-lg hover:shadow-xl hover:translate-y-[-2px] active:translate-y-[1px] transition-all duration-300 mt-4 flex items-center justify-center gap-2" type="submit">
+<span>Nurture Connection</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px- gutter flex flex-col items-center gap-8 bg-gradient-to-b from-surface to-secondary-fixed/30 border-t border-outline-variant/30 mt-20">
+<div class="font-display-lg text-headline-md text-primary">Sasha School of Life</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-tertiary-container hover:text-primary transition-colors font-body-md" href="#">Philosophy</a>
+<a class="text-tertiary-container hover:text-primary transition-colors font-body-md" href="#">Curriculum</a>
+<a class="text-tertiary-container hover:text-primary transition-colors font-body-md" href="#">Faculty</a>
+<a class="text-tertiary-container hover:text-primary transition-colors font-body-md" href="#">Careers</a>
+<a class="text-tertiary-container hover:text-primary transition-colors font-body-md" href="#">Privacy Policy</a>
+</div>
+<div class="flex gap-6 mt-4">
+<a class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined" style="font-size: 20px;">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined" style="font-size: 20px;">camera</span>
+</a>
+<a class="w-10 h-10 rounded-full glass-card flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined" style="font-size: 20px;">linked_camera</span>
+</a>
+</div>
+<p class="font-body-md text-body-md text-secondary text-center mt-4">
+            © 2024 Sasha School of Life. Nurturing every step of the journey.
+        </p>
+</footer>
+<script>
+        // Micro-interaction for form labels
+        const inputs = document.querySelectorAll('input, select, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.querySelector('label')?.classList.add('text-primary');
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.querySelector('label')?.classList.remove('text-primary');
+            });
+        });
+
+        // Atmospheric parallax for doodles
+        document.addEventListener('mousemove', (e) => {
+            const doodles = document.querySelectorAll('.floating-doodle');
+            const x = (window.innerWidth - e.pageX * 2) / 100;
+            const y = (window.innerHeight - e.pageY * 2) / 100;
+
+            doodles.forEach((doodle, index) => {
+                const speed = (index + 1) * 0.5;
+                doodle.style.transform = `translate(${x * speed}px, ${y * speed}px)`;
+            });
+        });
+    </script>
+</body></html>

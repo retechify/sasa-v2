@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About Us | Sasha School of Life</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4d5e6c",
+                    "inverse-surface": "#322f39",
+                    "inverse-on-surface": "#f5eefb",
+                    "on-primary-container": "#fffbff",
+                    "tertiary-fixed": "#d3e5f6",
+                    "secondary-fixed-dim": "#e5bad3",
+                    "on-primary-fixed-variant": "#5516be",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#d0bcff",
+                    "on-primary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e7e0ed",
+                    "surface-container": "#f3ebf8",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#6d3bd7",
+                    "surface-container-high": "#ede5f3",
+                    "secondary-container": "#fdd0ea",
+                    "on-secondary-fixed-variant": "#5c3d51",
+                    "surface": "#fef7ff",
+                    "background": "#fef7ff",
+                    "secondary-fixed": "#ffd8ed",
+                    "primary-fixed": "#e9ddff",
+                    "on-primary-fixed": "#23005c",
+                    "on-surface-variant": "#494454",
+                    "on-tertiary-fixed": "#0c1d29",
+                    "surface-container-low": "#f8f1fe",
+                    "on-background": "#1d1a23",
+                    "primary-fixed-dim": "#d0bcff",
+                    "on-tertiary-fixed-variant": "#384956",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#b7c9d9",
+                    "surface-bright": "#fef7ff",
+                    "secondary": "#765469",
+                    "primary": "#6b38d4",
+                    "surface-container-highest": "#e7e0ed",
+                    "on-tertiary-container": "#fcfcff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1d1a23",
+                    "on-secondary-fixed": "#2c1325",
+                    "surface-dim": "#ded7e4",
+                    "outline": "#7b7486",
+                    "outline-variant": "#cbc3d7",
+                    "tertiary-container": "#657785",
+                    "on-error": "#ffffff",
+                    "primary-container": "#8455ef",
+                    "on-secondary-container": "#79576c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max": "1200px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "cloud-overlap": "-40px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Quicksand"],
+                    "display-lg": ["Quicksand"],
+                    "headline-md": ["Quicksand"],
+                    "body-md": ["DM Sans"],
+                    "body-lg": ["DM Sans"],
+                    "label-sm": ["DM Sans"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "label-sm": ["13px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .organic-cloud-shape {
+            border-radius: 60% 40% 70% 30% / 40% 50% 60% 50%;
+        }
+
+        .watercolor-wash {
+            background: radial-gradient(circle at 50% 50%, rgba(208, 188, 255, 0.2) 0%, rgba(254, 247, 255, 0) 70%);
+        }
+
+        .floating-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .doodle-path {
+            stroke-dasharray: 5;
+            animation: dash 20s linear infinite;
+        }
+
+        @keyframes dash {
+            to { stroke-dashoffset: 1000; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-lg antialiased overflow-x-hidden">
+    <!-- TopNavBar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-8 py-3 w-[90%] mx-auto bg-surface/60 backdrop-blur-md rounded-full mt-6 border border-white/40 shadow-[0_10px_30px_rgba(139,92,246,0.1)] transition-transform" id="main-nav">
+        <a href="index.html" class="flex items-center gap-2 hover:opacity-90 transition-opacity">
+            <span class="font-display-lg text-headline-md text-primary tracking-tight">Sasha School of Life</span>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+            <a class="font-body-lg text-body-lg text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="index.html">Home</a>
+            <a class="font-body-lg text-body-lg text-primary font-bold border-b-2 border-primary pb-1 transition-all duration-300" href="about.html">About</a>
+            <a class="font-body-lg text-body-lg text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="programs.html">Programs</a>
+            <a class="font-body-lg text-body-lg text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="campus-life.html">Campus Life</a>
+            <a class="font-body-lg text-body-lg text-tertiary font-medium hover:text-primary-container transition-all duration-300" href="admissions.html">Admissions</a>
+        </div>
+        <a href="contact.html" class="bg-gradient-to-r from-primary to-[#C4B5FD] text-on-primary px-6 py-2.5 rounded-full font-medium shadow-sm hover:scale-95 active:scale-90 transition-transform whitespace-nowrap text-center">
+            Book a Campus Visit
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-48 pb-24 px-gutter overflow-hidden">
+        <!-- Watercolor/Cloud Background Elements -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full -z-10 opacity-60">
+            <div class="absolute top-20 left-1/4 w-[600px] h-[600px] watercolor-wash rounded-full blur-3xl"></div>
+            <div class="absolute top-40 right-1/4 w-[500px] h-[500px] bg-secondary-container/20 rounded-full blur-3xl"></div>
+        </div>
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="relative z-10" data-aos="fade-up">
+                <span class="bg-primary-fixed text-on-primary-fixed px-4 py-1.5 rounded-full text-label-sm font-label-sm mb-6 inline-block">NURTURING TOMORROW</span>
+                <h1 class="font-display-lg text-display-lg text-primary mb-6 leading-tight">
+                    A Sanctuary for <br/>
+                    <span class="text-secondary italic">Natural Discovery.</span>
+                </h1>
+                <p class="font-body-lg text-body-lg text-tertiary max-w-lg mb-8">
+                    At Sasha School of Life, we believe education is not the filling of a pail, but the lighting of a fire. Inspired by Montessori principles, we create a dreamscape where every child's curiosity is the compass for their unique journey.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#philosophy" class="bg-primary text-on-primary px-8 py-4 rounded-full font-medium shadow-lg hover:shadow-primary/20 transition-all flex items-center justify-center">Our Philosophy</a>
+                    <a href="contact.html" class="border-1.5 border-outline-variant text-secondary px-8 py-4 rounded-full font-medium hover:bg-white/50 transition-all flex items-center justify-center">Watch Our Story</a>
+                </div>
+            </div>
+            <div class="relative">
+                <!-- Main Cloud Frame Image -->
+                <div class="organic-cloud-shape overflow-hidden w-full aspect-square relative shadow-2xl z-20">
+                    <img alt="Children playing outdoors" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBumfTz_FkbbiZJrbvUTAyP3ROMLZSLxQ0e_SSzxFRER3oI1UPR4Rds6NeiWVK81X9g7G6zHzHZVM_LsakyeGZfPwReCRhtmio0TaWwevOu8eimD2UcvWSS3PYAn7Cr-eaC8I3iw4EAvFDoxYMmgK7jEOd7K2EsDjZPOmjet-M6BeKQieWwr91ccOg2xUEo2gmKqvEV_9Vkrho12hQ87jl2JhxaEUqh2oa0KhkOt2o7TvLDTI1jIwKcMsMiuAcexmIw4Y67d5dRn_Uo"/>
+                </div>
+                <!-- Decorative Elements -->
+                <div class="absolute -top-10 -right-10 w-40 h-40 bg-secondary-fixed/40 rounded-full blur-2xl floating-anim -z-10"></div>
+                <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-tertiary-fixed/30 rounded-full blur-2xl floating-anim -z-10" style="animation-delay: 2s;"></div>
+                <!-- Doodle Star -->
+                <svg class="absolute -top-4 right-10 text-primary w-12 h-12 opacity-40" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+                    <path d="M12 2L13.5 9.5L21 11L13.5 12.5L12 20L10.5 12.5L3 11L10.5 9.5L12 2Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section id="philosophy" class="py-24 px-gutter relative">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="font-display-lg text-display-lg text-primary mb-4">Our Heartbeat</h2>
+            <p class="font-body-lg text-body-lg text-tertiary max-w-2xl mx-auto">Cultivating the essential qualities of a thriving human soul through four foundational pillars.</p>
+        </div>
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Philosophy Card 1 -->
+            <div class="glass-card p-8 rounded-lg relative overflow-hidden group hover:-translate-y-2 transition-transform duration-500">
+                <div class="w-14 h-14 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+                    <span class="material-symbols-outlined text-primary text-3xl">psychology</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Montessori Philosophy</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Self-directed learning in a curated environment that respects each child's natural pace and rhythm.</p>
+                <div class="absolute -bottom-4 -right-4 opacity-5 group-hover:opacity-10 transition-opacity">
+                    <span class="material-symbols-outlined text-9xl">auto_awesome</span>
+                </div>
+                <!-- Doodle Leaf -->
+                <svg class="absolute top-4 right-4 text-secondary/30 w-8 h-8" fill="none" stroke="currentColor" stroke-width="1" viewbox="0 0 24 24">
+                    <path d="M12 21C12 21 16 16 16 11C16 6 12 3 12 3C12 3 8 6 8 11C8 16 12 21 12 21Z"></path>
+                </svg>
+            </div>
+            <!-- Philosophy Card 2 -->
+            <div class="glass-card p-8 rounded-lg relative overflow-hidden group hover:-translate-y-2 transition-transform duration-500 bg-secondary-fixed/10">
+                <div class="w-14 h-14 bg-secondary-fixed rounded-full flex items-center justify-center mb-6">
+                    <span class="material-symbols-outlined text-secondary text-3xl">favorite</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Holistic Development</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Nurturing the head, heart, and hands equally to ensure emotional resilience and academic brilliance.</p>
+                <!-- Doodle Book -->
+                <svg class="absolute bottom-4 left-4 text-primary/30 w-8 h-8" fill="none" stroke="currentColor" stroke-width="1" viewbox="0 0 24 24">
+                    <rect height="16" rx="2" width="16" x="4" y="4"></rect>
+                    <path d="M4 8H20M9 4V20"></path>
+                </svg>
+            </div>
+            <!-- Philosophy Card 3 -->
+            <div class="glass-card p-8 rounded-lg relative overflow-hidden group hover:-translate-y-2 transition-transform duration-500 bg-tertiary-fixed/10">
+                <div class="w-14 h-14 bg-tertiary-fixed rounded-full flex items-center justify-center mb-6">
+                    <span class="material-symbols-outlined text-tertiary text-3xl">palette</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Creative Education</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Fostering divergent thinking through arts, music, and storytelling as central elements of the curriculum.</p>
+                <!-- Doodle Star -->
+                <svg class="absolute top-1/2 right-4 text-tertiary/20 w-10 h-10" fill="none" stroke="currentColor" stroke-width="1" viewbox="0 0 24 24">
+                    <path d="M12 3L14.5 9H21L16 13L18 20L12 16L6 20L8 13L3 9H9.5L12 3Z"></path>
+                </svg>
+            </div>
+            <!-- Philosophy Card 4 -->
+            <div class="glass-card p-8 rounded-lg relative overflow-hidden group hover:-translate-y-2 transition-transform duration-500">
+                <div class="w-14 h-14 bg-surface-container-highest rounded-full flex items-center justify-center mb-6">
+                    <span class="material-symbols-outlined text-on-surface-variant text-3xl">forest</span>
+                </div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Nature Friendly</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Deep connection with the natural world through daily forest school sessions and organic gardening.</p>
+                <!-- Doodle Cloud -->
+                <svg class="absolute top-4 right-8 text-outline/20 w-12 h-8" fill="none" stroke="currentColor" stroke-width="1" viewbox="0 0 24 24">
+                    <path d="M17.5 19C15 19 13.5 17.5 13.5 17.5C13.5 17.5 12 19 9.5 19C7 19 5 17 5 14.5C5 12 7 10 9.5 10C10 10 10.5 10.1 10.9 10.3C11.6 8.4 13.4 7 15.5 7C18.3 7 20.5 9.2 20.5 12C20.5 14.8 18.3 17 15.5 17V19H17.5Z"></path>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Editorial Story Section -->
+    <section class="py-32 bg-surface-container-lowest relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-gutter text-center">
+            <h2 class="font-display-lg text-display-lg text-primary mb-12">The Sasha Story</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start text-left">
+                <div class="space-y-6">
+                    <p class="font-body-lg text-body-lg text-on-surface leading-relaxed first-letter:text-5xl first-letter:font-display-lg first-letter:text-primary first-letter:mr-3 first-letter:float-left">
+                        Our journey began with a simple question: what if a school felt less like a factory and more like a garden? We set out to build an environment where the child's natural instincts for order, discovery, and social harmony could flourish without the pressure of standardized testing.
+                    </p>
+                    <p class="font-body-lg text-body-lg text-tertiary">
+                        Today, Sasha School of Life is a thriving community of educators and families dedicated to the radical idea that children are already whole. We don't "fix" them or "prepare" them for a life that starts later; we celebrate the life they are living today.
+                    </p>
+                </div>
+                <div class="relative pt-12" id="faculty">
+                    <div class="bg-secondary-fixed/20 p-8 rounded-xl relative">
+                        <span class="material-symbols-outlined text-primary text-5xl absolute -top-6 -left-4">format_quote</span>
+                        <p class="font-body-lg italic text-on-secondary-container text-xl leading-relaxed">
+                            "The greatest sign of success for a teacher is to be able to say, 'The children are now working as if I did not exist.'"
+                        </p>
+                        <cite class="block mt-6 font-bold text-secondary">— Maria Montessori</cite>
+                    </div>
+                    <div class="mt-12 flex items-center gap-4">
+                        <img alt="Founder Portrait" class="w-16 h-16 rounded-full object-cover grayscale opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4uHmTKjatm6Nq8ly99Eb3rNO6CKEHCCrDxrwZIlluddt_ha-jtyWaUTwv0vHbhLLbE9NSOe8Ix-sVMOMLshmQT1US8cK2pd3LFggfmLMhpoSbWKhUGXQYJ5m8dmtUJ4M6LFLkqWmu4pVft4NyQPfa8633vU7N-GNJ2BB6b1jIE40ON5G3gkcPIn9HiBF2Efr6T3DKMDopOf-ARg3Hpq1cizt7R3yDbHdbwIOVSDOuoDU78Vcx8tEIlTXKur-4cieIt_lpqDpEkvwk"/>
+                        <div>
+                            <p class="font-bold text-primary">Sasha Valen</p>
+                            <p class="text-label-sm text-tertiary">Founder &amp; Creative Director</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-24 px-gutter">
+        <div class="max-w-7xl mx-auto rounded-xl bg-gradient-to-br from-primary-container to-primary p-12 lg:p-24 relative overflow-hidden text-center text-on-primary shadow-2xl">
+            <!-- Background Doodles -->
+            <div class="absolute inset-0 opacity-10 pointer-events-none">
+                <svg height="100%" width="100%">
+                    <circle cx="10%" cy="20%" fill="white" r="40"></circle>
+                    <circle cx="90%" cy="80%" fill="white" r="60"></circle>
+                    <path class="doodle-path" d="M0 50 Q 25 10, 50 50 T 100 50" fill="none" stroke="white" stroke-width="2"></path>
+                </svg>
+            </div>
+            <div class="relative z-10">
+                <h2 class="font-display-lg text-display-lg mb-8">Begin Your Child's <br/> Dream Journey</h2>
+                <p class="font-body-lg text-body-lg opacity-90 max-w-xl mx-auto mb-12">
+                    Schedule a private tour to experience the magic of our campus and meet our dedicated faculty.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="admissions.html" class="bg-surface text-primary px-10 py-5 rounded-full font-bold shadow-xl hover:scale-105 transition-transform flex items-center justify-center">Apply for Fall 2024</a>
+                    <a href="contact.html" class="border-2 border-white/30 text-white px-10 py-5 rounded-full font-bold hover:bg-white/10 transition-all flex items-center justify-center">Download Prospectus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-surface to-secondary-fixed/30 w-full py-12 px-gutter flex flex-col items-center gap-8 border-t border-outline-variant/30">
+        <div class="max-w-7xl w-full flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex flex-col items-center md:items-start">
+                <a href="index.html" class="font-display-lg text-headline-md text-primary mb-2 hover:opacity-90 transition-opacity">Sasha School of Life</a>
+                <p class="font-body-md text-body-md text-tertiary-container text-center md:text-left max-w-xs">
+                    Nurturing the curious minds of tomorrow in the heart of nature.
+                </p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8">
+                <a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors" href="about.html">Philosophy</a>
+                <a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors" href="programs.html">Curriculum</a>
+                <a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors" href="about.html#faculty">Faculty</a>
+                <a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors" href="contact.html">Careers</a>
+                <a class="font-body-md text-body-md text-tertiary-container hover:text-primary transition-colors" href="#">Privacy Policy</a>
+            </div>
+            <div class="flex gap-4">
+                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm cursor-pointer hover:bg-primary hover:text-white transition-all">
+                    <span class="material-symbols-outlined">alternate_email</span>
+                </div>
+                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm cursor-pointer hover:bg-primary hover:text-white transition-all">
+                    <span class="material-symbols-outlined">location_on</span>
+                </div>
+            </div>
+        </div>
+        <div class="text-label-sm text-tertiary-container opacity-60">
+            © 2024 Sasha School of Life. Nurturing every step of the journey.
+        </div>
+    </footer>
+
+    <script>
+        // Simple scroll interaction for Navbar
+        let lastScroll = 0;
+        const nav = document.getElementById('main-nav');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll <= 0) {
+                nav.classList.remove('-translate-y-32');
+                return;
+            }
+            if (currentScroll > lastScroll && currentScroll > 100) {
+                nav.classList.add('-translate-y-32');
+            } else {
+                nav.classList.remove('-translate-y-32');
+            }
+            lastScroll = currentScroll;
+        });
+
+        // Add intersection observer for reveal animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('[data-aos="fade-up"]').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
